@@ -12,6 +12,24 @@ Each day, 10–20 new skills and tools are published here, curated and prepared 
 
 ## فهرست روزها
 
+### 2026-12-02
+
+1. **add-authentication-system** — Implement secure user authentication system with chosen method and security best practices
+2. **add-changelog** — Generate and maintain project changelog with Keep a Changelog format
+3. **add-mutation-testing** — Setup comprehensive mutation testing with framework selection and CI integration
+4. **add-package** — Add and configure new package to workspace with proper structure and dependencies
+5. **add-performance-monitoring** — Setup comprehensive application performance monitoring with metrics, alerting, and observability
+6. **add-property-based-testing** — Implement property-based testing with framework selection and invariant identification
+7. **add-task** — creates draft task file in .specs/tasks/draft/ with original user intent
+8. **add-to-changelog** — Add entry to project changelog following Keep a Changelog format
+9. **address-comments** — Address PR comments
+10. **address-github-comments** — Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI.
+11. **adopt** — Brownfield audit — do existing artifacts actually work? Numbered migration plan. Unlike /project-stage-detect,…
+12. **adr-generator** — Use when you need to formalize a technical or architectural decision as a structured Architectural Decision Re…
+13. **ads** — When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on t…
+14. **advanced-evaluation** — This skill should be used for advanced LLM evaluation: LLM-as-judge systems, direct scoring, pairwise comparis…
+15. **aem-frontend-specialist** — Expert assistant for developing AEM components using HTL, Tailwind CSS, and Figma-to-code workflows with desig…
+
 ### 2026-12-04
 
 1. **academic-researcher** — Academic research specialist for scholarly sources, peer-reviewed papers, and academic literature. Use PROACTI…
