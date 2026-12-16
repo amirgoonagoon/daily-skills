@@ -1,0 +1,20 @@
+name: board_game_state
+description: Keep one authoritative text record of a board game and check the board against it before claiming a position is correct.
+title: Keep an authoritative board game record
+category: Learning and customization
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-4656254b-d243-4450-844e-873088174794
+  - message:assistant-msg-0f1d06ab-4da9-0192-0b72-873bb6a8ca47
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, no board position is claimed correct without checking the authoritative move list, and no deleted automatic checker acts from a stale position.
+    window_days: 30
+  rationale: 'During the 2026-11-22 chess game the board corrupted repeatedly: the queen vanished, pawns shifted, and the board reverted by two moves and later to move 24, while the assistant insisted the position was correct until user screenshots proved otherwise (message:assistant-msg-4656254b-d243-4450-844e-873088174794). An automatic checker promised every few minutes failed, then fired eight minutes late from a position five moves back, and was deleted while its scheduled job chess-auto-reply stayed orphaned (message:assistant-msg-0f1d06ab-4da9-0192-0b72-873bb6a8ca47). No existing skill covers live board state: skill_search found only verify_built_deliverable, which covers claiming a built artifact works, not maintaining a drifting game position. The skill keeps one authoritative move list, derives the board from it, checks before claiming correctness, and retires a checker together with its scheduled job.'
+  needs_review: false
+  review_after: 2026-12-23T09:37:44.294508+00:00
+  reviewed_at: 2026-11-23T09:37:44.294508+00:00
+  run_id: sirun_e06fbac5209742b9b5baa2c34adec0f9
