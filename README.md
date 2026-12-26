@@ -12,6 +12,24 @@ Each day, 10–20 new skills and tools are published here, curated and prepared 
 
 ## فهرست روزها
 
+### 2026-12-26
+
+1. **context7** — Expert in latest library versions, best practices, and correct syntax using up-to-date documentation
+2. **context7-auto-research** — Research libraries and APIs automatically by pulling live documentation into the agent's context before answering. Use when writing code against unfamiliar or f
+3. **contract-and-proposal-writer** — Generate professional, jurisdiction-aware business documents: freelance
+4. **contract-review** — Lightweight NDA, MSA, and vendor contract review for SMBs without legal on
+5. **contract-reviewer** — Systematic contract review assistance — clause extraction, risk flagging, and comparison — use when analyzing agreements.
+6. **conversation-memory** — Keep long conversations coherent — summarization checkpoints, entity tracking, topic stacks, and graceful context handoffs. Use when dialogues run long or span
+7. **conversational-ux** — Design voice and conversational interfaces — dialog flows, error recovery, and persona. Use when the interface speaks and listens rather than being tapped. For
+8. **conversion-optimizer** — Increase conversion rates — CRO audits, A/B testing, landing page optimization, and experimentation programs.
+9. **conversion-tracking** — When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled:
+10. **convex** — Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment.
+11. **cookie-debugging** — Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and cookie consent compliance. Use when diagnosin
+12. **copy-editing** — When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch.
+13. **copy-number-variation** — Copy-number variant analysis — detection from sequencing/arrays, segmentation, and clinical interpretation.
+14. **copywriter** — Write persuasive copy for ads, landing pages, emails, and more — headlines, hooks, and calls-to-action that convert.
+15. **copywriting** — When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the
+
 ### 2026-12-29
 
 1. **content-research-writer** — Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on ea
