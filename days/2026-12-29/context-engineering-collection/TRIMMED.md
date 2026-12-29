@@ -1,0 +1,1 @@
+TRIMMED INSTALL: only the collection's root SKILL.md (skill-map overview) was installed. The 20 individual skills it indexes were installed separately into custom-skills from the same repo. Dropped: examples/ (screenshots, prompt-lab app), researcher/ (benchmark data), docs/assets. Full original: ~/workspace/tweet-skills/sweep/Agent-Skills-for-Context-Engineering/

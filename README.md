@@ -12,6 +12,24 @@ Each day, 10–20 new skills and tools are published here, curated and prepared 
 
 ## فهرست روزها
 
+### 2026-12-29
+
+1. **content-research-writer** — Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on ea
+2. **content-strategist** — Design content strategies — audience research, pillar topics, editorial calendars, and measurement frameworks that tie content to revenue.
+3. **content-strategy** — When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial
+4. **content-studio** — Drafter pattern: turn source material into channel-ready drafts without losing the original meaning. Drafts are automatic; publishing, sending, or scheduling al
+5. **context-architecture** — Audit a codebase and bind every claim it makes about itself to a mechanism that fails when the claim
+6. **context-budget** — Audits Claude Code context window consumption across agents, skills, MCP servers, and rules. Identifies bloat, redundant components, and produces prioritized to
+7. **context-compression** — This skill should be used when long-running agent sessions need context compression, structured summarization, compaction, token-per-task optimization, or durab
+8. **context-degradation** — This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning, context clash, context confusion, atten
+9. **context-engineering** — Understand the components, mechanics, and constraints of context in agent systems. Use when writing, editing, or optimizing commands, skills, or sub-agents prom
+10. **context-engineering-collection** — A comprehensive collection of Agent Skills for context engineering, harness engineering, multi-agent architectures, and production agent systems. Use when build
+11. **context-fundamentals** — This skill should be used to explain or reason about the foundational concepts of context engineering: what context is, the anatomy of a context window, how att
+12. **context-manager** — Context management specialist for multi-agent workflows and long-running tasks. Use PROACTIVELY for complex projects, session coordination, and when context pre
+13. **context-optimization** — This skill should be used for improving context efficiency: context budgeting, observation masking, prefix or KV-cache strategy, partitioning, token-cost reduct
+14. **context-prime** — Load project context by reading README.md and listing the tracked files
+15. **context-window-management** — Manage LLM context windows deliberately — budgeting, prioritization, summarization, and retrieval instead of dumping everything in. Use when prompts grow long,
+
 ### 2026-12-28
 
 1. **consciousness-council** — Structures a multi-perspective council exercise for decisions, research trade-offs, and creative challenges. S…
