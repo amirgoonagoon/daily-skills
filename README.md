@@ -12,6 +12,24 @@ Each day, 10–20 new skills and tools are published here, curated and prepared 
 
 ## فهرست روزها
 
+### 2026-12-30
+
+1. **core-components** — Core component library and design system patterns. Use when building UI, using design tokens, or working with the component library.
+2. **core-web-vitals** — Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to "improve Core Web Vitals", "fix LCP", "reduce CLS", "o
+3. **corner-diagonals** — Apply diagonal-cut corners and chamfered edges to buttons, cards, panels, and container shells. Use when a design needs precise geometric framing, sci-fi UI sur
+4. **corner-lasers** — Create a corner-anchored laser composition with thin beams, a bright emitter node, bloom, and atmospheric glow or fog.
+5. **corrosion-science** — Corrosion mechanisms, electrochemical testing, and mitigation — from Pourbaix diagrams to coatings and cathodic protection.
+6. **cosmic-database** — Access COSMIC cancer mutation database. Query somatic mutations, Cancer Gene Census, mutational signatures, gene fusions, for cancer research and precision onco
+7. **cosmic-eldritch-horror** — Cosmic, eldritch, and Lovecraftian horror art direction for Blender with non-Euclidean cues, impossible scale, and incomprehensible forms.
+8. **council** — council
+9. **coupang-reviewer** — Generate human-looking Korean product reviews for Coupang (체험단 / 상품평).
+10. **cover-letter-generator** — Create personalized, compelling cover letters from a resume and job description. Use when the user asks for a cover letter, application letter, or motivation le
+11. **cover-letter-writer** — Write concise, role-specific cover letters that connect the candidate's story to the employer's needs.
+12. **cowork-plugin-customizer** — Customize a Muse AI plugin for a specific organization's tools and workflows.
+13. **cozy-wholesome-mood** — Cozy, cute, wholesome, relaxing, and peaceful mood direction for Blender assets and scenes.
+14. **cpp-pro** — Idiomatic modern C++: RAII, smart pointers, move semantics, value semantics, STL algorithms, and safe concurrency. Use when writing, reviewing, or structuring C
+15. **cra-vulnerability-obligations** — Use when a user asks what the EU Cyber Resilience Act (CRA) means for their
+
 ### 2026-12-26
 
 1. **context7** — Expert in latest library versions, best practices, and correct syntax using up-to-date documentation
