@@ -12,6 +12,24 @@ Each day, 10–20 new skills and tools are published here, curated and prepared 
 
 ## فهرست روزها
 
+### 2026-12-31
+
+1. **crafting-effective-readmes** — Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to your audience and project type.
+2. **create-agent** — Comprehensive guide for creating Claude Code agents with proper structure, triggering conditions, system prompts, and validation - combines official Anthropic b
+3. **create-an-asset** — Build a customer deck, one-pager or leave-behind from your account data, call notes and approved materials, with no made-up numbers. Use when the user asks for
+4. **create-architecture** — Author the architecture blueprint before code is written. Validates decisions against the pinned engine, flags knowledge gaps.
+5. **create-architecture-documentation** — Generate comprehensive architecture documentation with diagrams, ADRs, and interactive visualization
+6. **create-command** — Interactive assistant for creating new Claude commands with proper structure, patterns, and MCP tool integration
+7. **create-control-manifest** — Builds a short list of must-do and never-do coding rules per system from accepted ADRs. Use when the user wants programmer rules or a cheat sheet from the ADRs,
+8. **create-cowork-plugin** — Guide users through creating a new plugin from scratch in a Muse AI session.
+9. **create-database-migrations** — Create and manage database migrations with proper versioning and rollback support
+10. **create-epics** — Turns the GDDs and architecture into epics, one per architectural module. Use when the user wants to break the game into epics or plan the work before writing s
+11. **create-feature** — Scaffold new feature with boilerplate code, tests, and documentation
+12. **create-game-assets** — Plans, generates or sources, and validates consistent game art: style guides, sprites, pixel
+13. **create-hook** — Create and configure git hooks with intelligent project analysis, suggestions, and automated testing
+14. **create-ideas** — Generate ideas in one shot using creative sampling
+15. **create-jtbd** — Create Jobs-to-be-Done (JTBD) analysis for product features
+
 ### 2026-12-30
 
 1. **core-components** — Core component library and design system patterns. Use when building UI, using design tokens, or working with the component library.
