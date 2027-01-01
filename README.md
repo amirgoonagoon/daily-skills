@@ -12,6 +12,24 @@ Each day, 10–20 new skills and tools are published here, curated and prepared 
 
 ## فهرست روزها
 
+### 2027-01-01
+
+1. **create-onboarding-guide** — Create comprehensive developer onboarding guide with environment setup, workflows, and interactive tutorials
+2. **create-plan** — Create a concise plan. Use when a user explicitly asks for a plan related to a coding task.
+3. **create-pr** — Create pull requests using GitHub CLI with proper templates and formatting
+4. **create-prd** — Create Product Requirements Document (PRD) for new features
+5. **create-prp** — Create comprehensive Product Requirement Prompt (PRP) with research and validation
+6. **create-pull-request** — Create a pull request with GitHub CLI following the project conventions
+7. **create-rule** — Use when found gap or repetative issue, that produced by you or implemenataion agent. Esentially use it each time when you say "You absolutly right, I should ha
+8. **create-skill** — Guide for creating effective skills. This command should be used when users want to create a new skill (or update an existing skill) that extends Claude's capab
+9. **create-stories** — Breaks one epic into implementable stories with acceptance criteria. Use when the user wants stories for an epic or the next batch of work to build. Not for tur
+10. **create-viz** — Create publication-quality visualizations with Python. Use when turning query results or a DataFrame into a chart, selecting the right chart type for a trend or
+11. **create-workflow-command** — Create a workflow command that orchestrates multi-step execution through sub-agents with file-based task prompts
+12. **create-worktrees** — This command fetches all open pull requests using GitHub CLI, then creates a git worktree for each PR's branch in the ./tree/<BRANCH_NAME> directory.
+13. **create-yourself** — Why distill others when you can distill yourself? Deconstruct your chat history, diaries, and photos into a runnable digital self. / 与其蒸馏别人，不如蒸馏自己。欢迎加入数字永生！
+14. **creative-intake** — Creative brief intake: 7 required questions (purpose, audience, platform, tone, references, outcome, constraints), conversational technique.
+15. **creative-portfolio-resume** — Balance visual design with ATS compatibility for creative roles. Use when the user is in design, art, writing, marketing creative, or any visual/creative field
+
 ### 2026-12-31
 
 1. **crafting-effective-readmes** — Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to your audience and project type.
