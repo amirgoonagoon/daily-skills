@@ -12,6 +12,24 @@ Each day, 10–20 new skills and tools are published here, curated and prepared 
 
 ## فهرست روزها
 
+### 2027-01-02
+
+1. **creator-monetization** — Creator monetization — build a diversified revenue portfolio from an audience: memberships,
+2. **creator-profile-teardown** — Use when the user wants to analyze a creator, influencer, founder, or brand social account and understand positioning, content pillars, outlier posts, hooks, fo
+3. **creature-artist** — AAA creature modeling for fantasy, aliens, monsters, and organic creature design with believable anatomy and movement. Use for creature blockouts, muscle flow,
+4. **crewai** — Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition,
+5. **crewai-deep-dive** — Design role-based agent teams with CrewAI — agents, tasks, crews, and collaboration patterns for complex workflows.
+6. **crisis-and-moderation** — Use when something goes wrong on social — the crisis-and-moderation playbook for negative
+7. **crispr-screen-design** — Designing CRISPR screens — library choice, pooled screen workflow, MOI, and hit validation.
+8. **critical-thinking** — Challenge assumptions and encourage critical thinking to ensure the best possible solution and outcomes.
+9. **critique** — Comprehensive multi-perspective review using specialized judges with debate and consensus building
+10. **critique-affordance** — Critique a rendered screen's affordances — what looks clickable, state visibility, CTA clarity, and action discoverability. Use when reviewing an existing scree
+11. **critique-brand-consistency** — Critique a rendered screen against mood.md, voice.md, and tokens.md. Use when those brand files exist and you are checking compliance. For defining the visual l
+12. **critique-color** — Critique a rendered screen's colour — contrast ratios, palette coherence, and semantic meaning. Use when reviewing one screen. For a product-wide WCAG audit use
+13. **critique-composition** — Critique a rendered screen's composition — balance, whitespace, rhythm, and gestalt grouping. Use when a layout feels off but hierarchy is fine. For emphasis an
+14. **critique-information-density** — Critique a rendered screen's density — cognitive load, content prioritisation, scanning patterns, and progressive disclosure. Use when a screen feels overwhelmi
+15. **critique-typography** — Critique a rendered screen's typography — scale usage, readability, consistency, and token compliance. Use when reviewing type on a screen. For defining the sca
+
 ### 2027-01-01
 
 1. **create-onboarding-guide** — Create comprehensive developer onboarding guide with environment setup, workflows, and interactive tutorials
